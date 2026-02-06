@@ -1,4 +1,5 @@
-﻿public class News
+﻿namespace Common;
+public class News
 {
     public string Name { get; set; }
     public string Tag { get; set; }
